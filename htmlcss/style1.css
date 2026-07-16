@@ -1,0 +1,31 @@
+*{
+    color: black;
+}
+#navbar{
+    height: 60px;
+    background-color: black;
+}
+button{
+    background-color: orange;
+}
+#logo{
+    color: orange;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+}
+.box1{
+    height: 100px;
+    width: 100px;/*parent*/
+    background-color: green;
+    font-size: 10px;
+}
+.box2{
+    height: 50px;
+    width: 50%;/*child*/
+    background-color: yellow;
+    margin-left: 10%;
+    font-size: 2em;/*2times of parent font-size*/
+    width: 5rem;/*width of box2 is now 16x5=80 as anything written on body tag directly aqiures 16px*/
+}

@@ -1,0 +1,17 @@
+*{
+    background-color: pink;
+}
+h1{
+    color: blue;
+    background-color: yellow;
+}
+button:hover{
+    color: blue;
+}
+button{
+    background-color: chocolate;
+    border: 2px solid black;
+}
+.heading2{
+    visibility: hidden;
+}
